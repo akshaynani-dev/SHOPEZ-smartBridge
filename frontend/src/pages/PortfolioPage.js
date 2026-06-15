@@ -1,8 +1,7 @@
 import React, { useEffect, useState, useContext } from 'react';
-import { Container, Row, Col, Card, Button, Modal, Form } from 'react-bootstrap';
+import { Container, Row, Col, Card } from 'react-bootstrap';
 import { AuthContext } from '../context/AuthContext';
 import portfolioService from '../services/portfolioService';
-import tradeService from '../services/tradeService';
 import LoadingSpinner from '../components/LoadingSpinner';
 
 const PortfolioPage = () => {
